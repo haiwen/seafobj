@@ -79,7 +79,7 @@ def create_engine_from_conf(config):
 
     if need_connection_pool_fix and not has_event_listener(Pool, 'checkout', ping_connection):
         # We use has_event_listener to double check in case we call create_engine
-        # multipe times in the same process.
+        # multiple times in the same process.
         add_event_listener(Pool, 'checkout', ping_connection)
 
     return engine
@@ -100,7 +100,7 @@ def init_db_session_class(config):
 
 # This is used to fix the problem of "MySQL has gone away" that happens when
 # mysql server is restarted or the pooled connections are closed by the mysql
-# server beacause being idle for too long.
+# server because of being idle for too long.
 #
 # See http://stackoverflow.com/a/17791117/1467959
 def ping_connection(dbapi_connection, connection_record, connection_proxy): # pylint: disable=unused-argument

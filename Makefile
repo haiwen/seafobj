@@ -3,7 +3,7 @@ all:
 	@echo 'Usage: make <target>'
 	@echo
 	@echo '    unittest			run unit tests'
-	@echo '    functest			run funtional tests'
+	@echo '    functest			run functional tests'
 	@echo
 
 dist:

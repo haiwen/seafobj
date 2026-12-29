@@ -19,7 +19,7 @@ pip install boto
 
 #### Configure File
 
-update `./test/functional/data/ceph/seafile.conf` configure file if you want test ceph storage system.
+update `./test/functional/data/ceph/seafile.conf` configure file if you want to test ceph storage system.
 
 ### Run
 
@@ -27,5 +27,5 @@ run command `python run_test.py --sotrage {{fs|ceph}}`
 
 ### Note
 
-Test data will be migrate to ceph storage system when run ceph test case.
+Test data will be migrated to ceph storage system when run ceph test case.
 So make sure it doesn't affect you.

@@ -97,7 +97,7 @@ class CommitDiffer(object):
 
         if not self.fold_dirs:
             while True:
-                # Process newly added dirs and its sub-dirs, all files under
+                # Process newly added dirs and their sub-dirs, all files under
                 # these dirs should be marked as added.
                 try:
                     dir_dent = new_dirs.pop(0)
@@ -129,7 +129,7 @@ class CommitDiffer(object):
             ret_added_dirs = []
 
             # If an empty file or dir is generated from renaming or moving, just add it into both added_files
-            # and deleted_files, because we can't know where it actually come from.
+            # and deleted_files, because we can't know where it actually comes from.
             del_file_dict = {}
             for de in deleted_files:
                 if de.obj_id != ZERO_OBJ_ID:
