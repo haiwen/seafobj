@@ -287,7 +287,7 @@ class SeafSwiftClient(object):
                              (obj_id, SeafSwiftClient.MAX_RETRY))
 
 class SeafObjStoreSwift(AbstractObjStore):
-    '''Swift backend for seafile objecs'''
+    '''Swift backend for seafile objects'''
     def __init__(self, compressed, swift_conf, crypto=None, cache=None):
         AbstractObjStore.__init__(self, compressed, crypto, cache)
         self.swift_client = SeafSwiftClient(swift_conf)

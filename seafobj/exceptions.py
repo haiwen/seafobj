@@ -9,14 +9,14 @@ class SeafObjException(Exception):
         return self.msg
 
 class InvalidConfigError(SeafObjException):
-    '''This Exception is rasied when error happens during parsing
+    '''This Exception is raised when error happens during parsing
     seafile.conf
 
     '''
     pass
 
 class ObjectFormatError(SeafObjException):
-    '''This Exception is rasied when error happened during parse object
+    '''This Exception is raised when error happened during parse object
     format
 
     '''
@@ -33,6 +33,6 @@ class SwiftAuthenticateError(SeafObjException):
     pass
 
 class SeafCryptoException(SeafObjException):
-    '''This exception is raised when crypto realted operation failed.
+    '''This exception is raised when crypto related operation failed.
     '''
     pass

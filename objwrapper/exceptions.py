@@ -9,7 +9,7 @@ class ObjWrapperException(Exception):
         return self.msg
 
 class InvalidConfigError(ObjWrapperException):
-    '''This Exception is rasied when error happens during parsing
+    '''This Exception is raised when error happens during parsing
     seafile.conf
 
     '''
